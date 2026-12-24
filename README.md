@@ -7,7 +7,7 @@ I'm passionate about **Cloud Computing, Linux Systems, and DevOps**. I enjoy lea
 - 🔭 **Currently working on:** AWS AI Background Remover & Uptime Monitor
 - 🌱 **Currently learning:** AWS, Docker, Terraform, Python & Linux
 - ☁️ **Interested in:** Cloud Engineering, DevOps, Automation & Networking
-- 💬 **Ask me about:** Linux, Bash Scripting, AWS, Python & JavaScript
+- 💬 **Ask me about:** Linux, Bash Scripting,Git, AWS, Python & JavaScript
 - 📫 **Reach me:** dhakalaayush12345@gmail.com
 - ⚡ **Fun fact:** I enjoy trying things differently and learning through experimentation.
 
