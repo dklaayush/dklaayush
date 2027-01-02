@@ -67,7 +67,7 @@ A project focused on monitoring website and service availability, exploring netw
 <p align="left">
 <a href="https://www.linkedin.com/in/aayush-dhakal-ba71632a9/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/hitherto_aayush/"><img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" /></a>
-<a href="https://www.facebook.com/YOUR-FACEBOOK-USERNAME/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" height="40" alt="Facebook" /></a>
+<a href="https://www.facebook.com/aayush.dhakal.9619934"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" height="40" alt="Facebook" /></a>
 </p>
 
 ---
